@@ -1,0 +1,19 @@
+{
+  "source_url": "https://www.jpx.co.jp/equities/carbon-credit/daily/index.html",
+  "source_name": "J-Credit",
+  "date_column": "trade_date",
+  "price_column": "price",
+  "date_format": "%Y/%m/%d",
+  "currency": "JPY/t-CO2",
+  "db_path": "data/jcredit_prices.db",
+  "excel_path": "data/jcredit_prices.xlsx",
+  "source_type": "pdf",
+  "pdf_table_pages": "1",
+  "pdf_date_header": "約定日",
+  "pdf_price_header": "価格",
+  "pdf_link_pattern": "daily/",
+  "pdf_date_format_in_url": "%Y%m%d",
+  "pdf_filename_suffix": "_cc_quotations.pdf",
+  "pdf_time_zone": "Asia/Tokyo",
+  "pdf_use_date_match": true
+}
